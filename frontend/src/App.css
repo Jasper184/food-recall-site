@@ -1,0 +1,171 @@
+.recall-app {
+  min-height: 100vh;
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+.recall-header {
+  margin-bottom: 24px;
+}
+
+.recall-header h1 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.recall-subtitle {
+  color: var(--color-muted, #555);
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.recall-search {
+  margin-bottom: 20px;
+}
+
+.search-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 200px;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 1px solid var(--border, #ccc);
+  border-radius: 8px;
+}
+
+.search-input:focus {
+  outline: 2px solid var(--accent, #0a7ea4);
+  outline-offset: 2px;
+}
+
+.search-btn {
+  padding: 10px 18px;
+  font-size: 1rem;
+  font-weight: 600;
+  background: var(--accent, #0a7ea4);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.search-btn:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.search-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.recall-note {
+  margin: 8px 0 0 0;
+  font-size: 0.875rem;
+  color: var(--color-muted, #555);
+}
+
+.recall-error {
+  padding: 12px;
+  margin-bottom: 16px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.recall-results {
+  margin-bottom: 32px;
+}
+
+.recall-count {
+  font-size: 0.9rem;
+  color: var(--color-muted, #555);
+  margin-bottom: 12px;
+}
+
+.recall-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.recall-card {
+  padding: 16px;
+  border: 1px solid var(--border, #e5e5e5);
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+}
+
+.recall-card-head {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.recall-id {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.recall-class {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 6px;
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.recall-status {
+  font-size: 0.75rem;
+  color: var(--color-muted, #555);
+}
+
+.recall-product {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.recall-brand,
+.recall-reason,
+.recall-states,
+.recall-date {
+  font-size: 0.9rem;
+  color: #333;
+  margin-bottom: 4px;
+}
+
+.recall-reason {
+  margin-top: 8px;
+}
+
+.recall-empty {
+  color: var(--color-muted, #555);
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 24px;
+}
+
+.recall-footer {
+  padding-top: 24px;
+  border-top: 1px solid var(--border, #e5e5e5);
+  font-size: 0.85rem;
+  color: var(--color-muted, #555);
+}
+
+.recall-footer a {
+  color: var(--accent, #0a7ea4);
+}
